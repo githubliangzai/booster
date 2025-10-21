@@ -1,3 +1,11 @@
+## v4.17.0 (Upcoming)
+
+- Add Android Gradle Plugin 8.x compatibility support
+- New module `booster-android-gradle-v8_x` for AGP 8.0 - 8.6+ compatibility
+- Support Gradle 8.0+ with configuration cache
+- Enhanced namespace-aware variant configuration for AGP 8.x
+- Updated compatibility table with AGP 8.x and Gradle 8.x version mappings
+
 ## v4.16.2
 
 - Fix `Project.getJarTaskProviders(BaseVariant?)` with projects do not have `android` extension
