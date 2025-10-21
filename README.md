@@ -66,6 +66,12 @@ The following table lists which version of Gradle is required for each version o
 | 7.2                   | 7.3.3+   |
 | 7.3                   | 7.4+     |
 | 7.4                   | 7.5+     |
+| 8.0                   | 8.0+     |
+| 8.1                   | 8.0+     |
+| 8.2                   | 8.2+     |
+| 8.3                   | 8.4+     |
+| 8.4                   | 8.6+     |
+| 8.5+                  | 8.7+     |
 
 ## Best Practise | 最佳实践
 
